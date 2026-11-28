@@ -1,5 +1,5 @@
 {
-  "originHash" : "2fd3c54a6cddb9a5b681faca45cf93937e1bc495b44f988baa13888fc09b862b",
+  "originHash" : "004bbfaa33e50baf9477f6ff01ac23b699f81bf1a9b414e305c64acb33d1ab0b",
   "pins" : [
     {
       "identity" : "argmax-oss-swift",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/FluidInference/FluidAudio.git",
       "state" : {
-        "revision" : "21493f8dac5a97e65742e6ff26f42f164c2fda0f",
-        "version" : "0.17.4"
+        "revision" : "e0c6103bc87a88d25276cad491c86e757f58c865",
+        "version" : "0.18.4"
       }
     },
     {
